@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hub_widget_label">Revyu Hub</string>
+    <string name="hub_widget_desc">Schedule, flashcards, quiz, Q\u0026A and exam in one widget. Tap the dots to switch pages.</string>
+    <string name="practice_add_hub">Revyu widget</string>
+
+    <string name="hub_page_home">Home</string>
+    <string name="hub_page_flashcard">Flashcards</string>
+    <string name="hub_page_quiz">Quiz</string>
+    <string name="hub_page_qna">Q\u0026A</string>
+    <string name="hub_page_exam">Exam</string>
+
+    <string name="hub_pill_review">REVIEW</string>
+    <string name="hub_pill_event">EVENT</string>
+    <string name="hub_pill_today">TODAY</string>
+    <string name="hub_action_review">Review →</string>
+    <string name="hub_action_view_all">View all →</string>
+    <string name="hub_empty_headline">No schedule yet</string>
+    <string name="hub_empty_detail">Open Revyu to add your Study Load</string>
+    <string name="hub_free_detail">Tap to open Smart Calendar</string>
+
+    <string name="hub_no_content">Nothing here yet. Generate a Study Set in Revyu first.</string>
+</resources>
